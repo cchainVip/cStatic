@@ -1,0 +1,42 @@
+{
+  "name": "CSwap",
+  "timestamp": "2025-11-12T08:00:00.098Z",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tags": {},
+  "logoURI": "https://swap.osa.st/tokens/swap.png",
+  "keywords": [
+    "Cc",
+    "Swap",
+    "Tokens"
+  ],
+  "tokens": [
+	{
+      "chainId": 51112,
+      "address": "0xcca0818689680b7686cc192035ed23c8843c6892",
+      "name": "Wrapped Cc",
+      "symbol": "WCC",
+      "decimals": 18,
+      "logoURI": "https://swap.osa.st/tokens/0xcca0818689680b7686cc192035ed23c8843c6892.png"
+    },
+	{
+      "chainId": 51112,
+      "address": "0x996cd0573fc014ecf4e0cd5bc2551cff7e85c227",
+      "name": "Tether Usdt",
+      "symbol": "USDT",
+      "decimals": 18,
+      "logoURI": "https://swap.osa.st/tokens/0x996cd0573fc014ecf4e0cd5bc2551cff7e85c227.png"
+    },
+	{
+      "chainId": 51112,
+      "address": "0xcca0818689680b7686cc192035ed23c8843c6892",
+      "name": "Wraped C Coin",
+      "symbol": "WCC",
+      "decimals": 18,
+      "logoURI": "https://swap.osa.st/tokens/0xcca0818689680b7686cc192035ed23c8843c6892.png"
+    }
+  ]
+}
